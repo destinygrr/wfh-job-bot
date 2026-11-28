@@ -1,17 +1,53 @@
-# WFH Job Bot — digest 28 Nov 2026, 08:44 AM
+# WFH Job Bot — digest 28 Nov 2026, 06:01 PM
 
-**1 new job(s)** matching AI-Testing / Teaching from 234 fetched.
+**4 new job(s)** matching AI-Testing / Teaching from 256 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | AI Enablement Trainer/Engineer (Markham, ON) | Bitovi | Markham, Ontario, Canada | - | LinkedIn | [Apply](https://ca.linkedin.com/jobs/view/ai-enablement-trainer-engineer-markham-on-at-bitovi-4495230038) |
+| 1 | 83/100 | C# Developer - AI Trainer | DataAnnotation | Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/c%23-developer-ai-trainer-at-dataannotation-4494697819) |
+| 2 | 83/100 | Go Developer - AI Trainer | DataAnnotation | Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/go-developer-ai-trainer-at-dataannotation-4495207427) |
+| 3 | 83/100 | Go Developer - AI Trainer | DataAnnotation | Netherlands | - | LinkedIn | [Apply](https://nl.linkedin.com/jobs/view/go-developer-ai-trainer-at-dataannotation-4494695941) |
+| 4 | 83/100 | React Native Developer - AI Trainer | DataAnnotation | Netherlands | - | LinkedIn | [Apply](https://nl.linkedin.com/jobs/view/react-native-developer-ai-trainer-at-dataannotation-4494696922) |
 
 ## Ready-to-paste cover notes
 
-**1) AI Enablement Trainer/Engineer (Markham, ON) — Bitovi**
+**1) C# Developer - AI Trainer — DataAnnotation**
 ```
 Dear Hiring Team,
-I am applying for the AI Enablement Trainer/Engineer (Markham, ON) role at Bitovi.
+I am applying for the C# Developer - AI Trainer role at DataAnnotation.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) Go Developer - AI Trainer — DataAnnotation**
+```
+Dear Hiring Team,
+I am applying for the Go Developer - AI Trainer role at DataAnnotation.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**3) Go Developer - AI Trainer — DataAnnotation**
+```
+Dear Hiring Team,
+I am applying for the Go Developer - AI Trainer role at DataAnnotation.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**4) React Native Developer - AI Trainer — DataAnnotation**
+```
+Dear Hiring Team,
+I am applying for the React Native Developer - AI Trainer role at DataAnnotation.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -20,8 +56,8 @@ Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 70 jobs
-- **apna**: 211 jobs
+- **linkedin**: 90 jobs
+- **apna**: 212 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
 - **jobicy**: 0 jobs
