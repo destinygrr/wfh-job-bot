@@ -1,42 +1,30 @@
-# WFH Job Bot — digest 29 Nov 2026, 06:35 PM
+# WFH Job Bot — digest 30 Nov 2026, 09:35 AM
 
-**2 new job(s)** matching AI-Testing / Teaching from 227 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 236 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 91/100 | Gen AI Trainer | Maurya Technical Private Limited | Lucknow, Uttar Pradesh, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/gen-ai-trainer-at-maurya-technical-private-limited-4495614466) |
-| 2 | 83/100 | Derivatives Analyst | Mansukh Securities & Finance Ltd. | Greater Ahmedabad Area | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/derivatives-analyst-at-mansukh-securities-finance-ltd-4495600941) |
+| 1 | 83/100 | High School Mathematics Teacher | EduBloom Talent Solutions | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/high-school-mathematics-teacher-at-edubloom-talent-solutions-4494290561) |
 
 ## Ready-to-paste cover notes
 
-**1) Gen AI Trainer — Maurya Technical Private Limited**
+**1) High School Mathematics Teacher — EduBloom Talent Solutions**
 ```
 Dear Hiring Team,
-I am applying for the Gen AI Trainer role at Maurya Technical Private Limited.
-I bring 20+ years of experience in software testing, QA and AI model evaluation.
-I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**2) Derivatives Analyst — Mansukh Securities & Finance Ltd.**
-```
-Dear Hiring Team,
-I am applying for the Derivatives Analyst role at Mansukh Securities & Finance Ltd..
-I bring 20+ years of experience in equity research, financial analysis and derivatives.
-I am fully set up to work from home with a stable internet connection.
+I am applying for the High School Mathematics Teacher role at EduBloom Talent Solutions.
+I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
+I am based in Hyderabad and available for an in-person interview.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 50 jobs
-- **apna**: 212 jobs
+- **linkedin**: 70 jobs
+- **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 2 jobs
+- **jobicy**: 3 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
