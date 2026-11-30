@@ -1,17 +1,17 @@
-# WFH Job Bot — digest 30 Nov 2026, 09:35 AM
+# WFH Job Bot — digest 30 Nov 2026, 11:12 PM
 
-**1 new job(s)** matching AI-Testing / Teaching from 236 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 264 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | High School Mathematics Teacher | EduBloom Talent Solutions | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/high-school-mathematics-teacher-at-edubloom-talent-solutions-4494290561) |
+| 1 | 75/100 | Warehouse And Logistic Execute | PV Smart Ennergyy LLP | Chanda Nagar, Hyderabad | ₹20k-30k/yr | Apna | [Apply](https://apna.co/job/hyderabad/warehouse-and-logistic-execute-218481397) |
 
 ## Ready-to-paste cover notes
 
-**1) High School Mathematics Teacher — EduBloom Talent Solutions**
+**1) Warehouse And Logistic Execute — PV Smart Ennergyy LLP**
 ```
 Dear Hiring Team,
-I am applying for the High School Mathematics Teacher role at EduBloom Talent Solutions.
+I am applying for the Warehouse And Logistic Execute role at PV Smart Ennergyy LLP.
 I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
 I am based in Hyderabad and available for an in-person interview.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -20,10 +20,10 @@ Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 70 jobs
+- **linkedin**: 100 jobs
 - **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
-- **remotive**: 48 jobs
+- **remotive**: 40 jobs
 - **jobicy**: 3 jobs
 
 ## Safety checklist before you apply
