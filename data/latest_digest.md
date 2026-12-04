@@ -1,30 +1,30 @@
-# WFH Job Bot — digest 04 Dec 2026, 01:51 AM
+# WFH Job Bot — digest 04 Dec 2026, 01:52 PM
 
-**1 new job(s)** matching AI-Testing / Teaching from 208 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 219 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | Education Verification Specialist (Background Verification) | Helloverify | Noida, Uttar Pradesh, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/education-verification-specialist-background-verification-at-helloverify-4495459451) |
+| 1 | 75/100 | Primary Mathematics Teacher | Siate Felici School | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/primary-mathematics-teacher-at-siate-felici-school-4496102191) |
 
 ## Ready-to-paste cover notes
 
-**1) Education Verification Specialist (Background Verification) — Helloverify**
+**1) Primary Mathematics Teacher — Siate Felici School**
 ```
 Dear Hiring Team,
-I am applying for the Education Verification Specialist (Background Verification) role at Helloverify.
-I bring 20+ years of experience in documentation, KYC verification and compliance.
-I am fully set up to work from home with a stable internet connection.
+I am applying for the Primary Mathematics Teacher role at Siate Felici School.
+I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
+I am based in Hyderabad and available for an in-person interview.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 50 jobs
-- **apna**: 209 jobs
+- **linkedin**: 60 jobs
+- **apna**: 211 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
-- **remotive**: 40 jobs
-- **jobicy**: 2 jobs
+- **remotive**: 48 jobs
+- **jobicy**: 0 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
