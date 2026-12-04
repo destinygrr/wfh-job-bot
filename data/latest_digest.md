@@ -1,30 +1,42 @@
-# WFH Job Bot — digest 04 Dec 2026, 01:52 PM
+# WFH Job Bot — digest 04 Dec 2026, 11:03 PM
 
-**1 new job(s)** matching AI-Testing / Teaching from 219 fetched.
+**2 new job(s)** matching AI-Testing / Teaching from 246 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 75/100 | Primary Mathematics Teacher | Siate Felici School | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/primary-mathematics-teacher-at-siate-felici-school-4496102191) |
+| 1 | 83/100 | Document Verification Officer | Velora Aviation | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | - | LinkedIn | [Apply](https://ae.linkedin.com/jobs/view/document-verification-officer-at-velora-aviation-4476291648) |
+| 2 | 83/100 | KYC Operations Analyst 1, Citi Commercial Bank (UAE Nationals Only) | Citi | Dubai, Dubai, United Arab Emirates | - | LinkedIn | [Apply](https://ae.linkedin.com/jobs/view/kyc-operations-analyst-1-citi-commercial-bank-uae-nationals-only-at-citi-4486906802) |
 
 ## Ready-to-paste cover notes
 
-**1) Primary Mathematics Teacher — Siate Felici School**
+**1) Document Verification Officer — Velora Aviation**
 ```
 Dear Hiring Team,
-I am applying for the Primary Mathematics Teacher role at Siate Felici School.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
+I am applying for the Document Verification Officer role at Velora Aviation.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) KYC Operations Analyst 1, Citi Commercial Bank (UAE Nationals Only) — Citi**
+```
+Dear Hiring Team,
+I am applying for the KYC Operations Analyst 1, Citi Commercial Bank (UAE Nationals Only) role at Citi.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 60 jobs
+- **linkedin**: 90 jobs
 - **apna**: 211 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 0 jobs
+- **jobicy**: 3 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
