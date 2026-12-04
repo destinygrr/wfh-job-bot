@@ -1,31 +1,19 @@
-# WFH Job Bot — digest 02 Dec 2026, 10:30 PM
+# WFH Job Bot — digest 04 Dec 2026, 01:51 AM
 
-**2 new job(s)** matching AI-Testing / Teaching from 222 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 208 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 75/100 | PRIMARY TEACHER | Neeva School of Learning | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/primary-teacher-at-neeva-school-of-learning-4492219109) |
-| 2 | 75/100 | Teacher | MGM International School | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://www.linkedin.com/jobs/view/4497618119) |
+| 1 | 83/100 | Education Verification Specialist (Background Verification) | Helloverify | Noida, Uttar Pradesh, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/education-verification-specialist-background-verification-at-helloverify-4495459451) |
 
 ## Ready-to-paste cover notes
 
-**1) PRIMARY TEACHER — Neeva School of Learning**
+**1) Education Verification Specialist (Background Verification) — Helloverify**
 ```
 Dear Hiring Team,
-I am applying for the PRIMARY TEACHER role at Neeva School of Learning.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**2) Teacher — MGM International School**
-```
-Dear Hiring Team,
-I am applying for the Teacher role at MGM International School.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
+I am applying for the Education Verification Specialist (Background Verification) role at Helloverify.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
@@ -33,10 +21,10 @@ Gnyanneshwar Rao
 
 ## Source status
 - **linkedin**: 50 jobs
-- **apna**: 208 jobs
+- **apna**: 209 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
-- **remotive**: 48 jobs
-- **jobicy**: 0 jobs
+- **remotive**: 40 jobs
+- **jobicy**: 2 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
