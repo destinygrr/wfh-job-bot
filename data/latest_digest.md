@@ -1,23 +1,31 @@
-# WFH Job Bot — digest 05 Dec 2026, 08:53 AM
+# WFH Job Bot — digest 05 Dec 2026, 06:41 PM
 
-**7 new job(s)** matching AI-Testing / Teaching from 238 fetched.
+**4 new job(s)** matching AI-Testing / Teaching from 261 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 97/100 | AI Trainers Network - Swahili | Welo Global | Anywhere | ~₹5 LPA | Jobicy | [Apply](https://jobicy.com/jobs/158800-ai-trainers-network-swahili) |
-| 2 | 97/100 | AI Trainers Network - Somali | Welo Global | Anywhere | ~₹5 LPA | Jobicy | [Apply](https://jobicy.com/jobs/158798-ai-trainers-network-somali) |
-| 3 | 97/100 | AI Trainers Network - Romanian | Welo Global | Anywhere | ~₹5 LPA | Jobicy | [Apply](https://jobicy.com/jobs/158794-ai-trainers-network-romanian) |
-| 4 | 97/100 | AI Trainers Network - Irish | Welo Global | Anywhere | ~₹5 LPA | Jobicy | [Apply](https://jobicy.com/jobs/158734-ai-trainers-network-irish) |
-| 5 | 85/100 | Sr Buyer, Global Procurement Central Services (GPCS) | Amazon | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/sr-buyer-global-procurement-central-services-gpcs-at-amazon-4497041645) |
-| 6 | 83/100 | Offline Tutor-English and Mathematics Subject Matter Expert | MG Online Tuition | Kottayam, Kerala, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/offline-tutor-english-and-mathematics-subject-matter-expert-at-mg-online-tuition-4498881186) |
-| 7 | 75/100 | Assistant Manager Purchase | ibis, ibis Styles, ibis budget | Greater Hyderabad Area | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/assistant-manager-purchase-at-ibis-ibis-styles-ibis-budget-4497536646) |
+| 1 | 83/100 | Lithuanian Language – Generative AI Data Annotation Analyst | iMerit | Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/lithuanian-language-%E2%80%93-generative-ai-data-annotation-analyst-at-imerit-4496955067) |
+| 2 | 83/100 | AI Developer und KI-Trainer (m/w/d) | RLVNT.AI | Hannover, Lower Saxony, Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/ai-developer-und-ki-trainer-m-w-d-at-rlvnt-ai-4495192554) |
+| 3 | 83/100 | AI Trainer/ Consultant | Spartif | Hengelo, Overijssel, Netherlands | - | LinkedIn | [Apply](https://nl.linkedin.com/jobs/view/ai-trainer-consultant-at-spartif-4497198678) |
+| 4 | 83/100 | AI Data Trainer - Dutch and English, Artificial General Intelligence - Studentjob.nl | Jobster | The Hague, South Holland, Netherlands | - | LinkedIn | [Apply](https://nl.linkedin.com/jobs/view/ai-data-trainer-dutch-and-english-artificial-general-intelligence-studentjob-nl-at-jobster-4497170706) |
 
 ## Ready-to-paste cover notes
 
-**1) AI Trainers Network - Swahili — Welo Global**
+**1) Lithuanian Language – Generative AI Data Annotation Analyst — iMerit**
 ```
 Dear Hiring Team,
-I am applying for the AI Trainers Network - Swahili role at Welo Global.
+I am applying for the Lithuanian Language – Generative AI Data Annotation Analyst role at iMerit.
+I bring 20+ years of experience in remote collaboration, AI data work and analysis.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) AI Developer und KI-Trainer (m/w/d) — RLVNT.AI**
+```
+Dear Hiring Team,
+I am applying for the AI Developer und KI-Trainer (m/w/d) role at RLVNT.AI.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -25,10 +33,10 @@ Regards,
 Gnyanneshwar Rao
 ```
 
-**2) AI Trainers Network - Somali — Welo Global**
+**3) AI Trainer/ Consultant — Spartif**
 ```
 Dear Hiring Team,
-I am applying for the AI Trainers Network - Somali role at Welo Global.
+I am applying for the AI Trainer/ Consultant role at Spartif.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -36,67 +44,23 @@ Regards,
 Gnyanneshwar Rao
 ```
 
-**3) AI Trainers Network - Romanian — Welo Global**
+**4) AI Data Trainer - Dutch and English, Artificial General Intelligence - Studentjob.nl — Jobster**
 ```
 Dear Hiring Team,
-I am applying for the AI Trainers Network - Romanian role at Welo Global.
+I am applying for the AI Data Trainer - Dutch and English, Artificial General Intelligence - Studentjob.nl role at Jobster.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**4) AI Trainers Network - Irish — Welo Global**
-```
-Dear Hiring Team,
-I am applying for the AI Trainers Network - Irish role at Welo Global.
-I bring 20+ years of experience in software testing, QA and AI model evaluation.
-I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**5) Sr Buyer, Global Procurement Central Services (GPCS) — Amazon**
-```
-Dear Hiring Team,
-I am applying for the Sr Buyer, Global Procurement Central Services (GPCS) role at Amazon.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**6) Offline Tutor-English and Mathematics Subject Matter Expert — MG Online Tuition**
-```
-Dear Hiring Team,
-I am applying for the Offline Tutor-English and Mathematics Subject Matter Expert role at MG Online Tuition.
-I bring 20+ years of experience in teaching, tutoring and mentoring students.
-I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**7) Assistant Manager Purchase — ibis, ibis Styles, ibis budget**
-```
-Dear Hiring Team,
-I am applying for the Assistant Manager Purchase role at ibis, ibis Styles, ibis budget.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 60 jobs
+- **linkedin**: 100 jobs
 - **apna**: 211 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
-- **remotive**: 48 jobs
-- **jobicy**: 7 jobs
+- **remotive**: 40 jobs
+- **jobicy**: 2 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
