@@ -1,19 +1,18 @@
-# WFH Job Bot — digest 07 Dec 2026, 09:35 AM
+# WFH Job Bot — digest 07 Dec 2026, 11:40 PM
 
-**3 new job(s)** matching AI-Testing / Teaching from 248 fetched.
+**2 new job(s)** matching AI-Testing / Teaching from 249 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 95/100 | Inventory Manager | Dhl Supply Chain India Private Limited | Hyderabad | ₹50k-60k/yr | Apna | [Apply](https://apna.co/job/hyderabad/inventory-manager-693094960) |
-| 2 | 83/100 | Code Data Annotation Quality Specialist | Mistral | London, England, United Kingdom | - | LinkedIn | [Apply](https://uk.linkedin.com/jobs/view/code-data-annotation-quality-specialist-at-mistral-4498263261) |
-| 3 | 83/100 | Data Verification Executive | Earningzen Private Limted | Noida, Uttar Pradesh, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/data-verification-executive-at-earningzen-private-limted-4495922591) |
+| 1 | 85/100 | TL-Procurement | Cognizant | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/tl-procurement-at-cognizant-4498405829) |
+| 2 | 83/100 | Arabic Tutor - AI Trainer | DataAnnotation | United Arab Emirates | - | LinkedIn | [Apply](https://ae.linkedin.com/jobs/view/arabic-tutor-ai-trainer-at-dataannotation-4491526057) |
 
 ## Ready-to-paste cover notes
 
-**1) Inventory Manager — Dhl Supply Chain India Private Limited**
+**1) TL-Procurement — Cognizant**
 ```
 Dear Hiring Team,
-I am applying for the Inventory Manager role at Dhl Supply Chain India Private Limited.
+I am applying for the TL-Procurement role at Cognizant.
 I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
 I am based in Hyderabad and available for an in-person interview.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -21,22 +20,11 @@ Regards,
 Gnyanneshwar Rao
 ```
 
-**2) Code Data Annotation Quality Specialist — Mistral**
+**2) Arabic Tutor - AI Trainer — DataAnnotation**
 ```
 Dear Hiring Team,
-I am applying for the Code Data Annotation Quality Specialist role at Mistral.
-I bring 20+ years of experience in remote collaboration, AI data work and analysis.
-I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**3) Data Verification Executive — Earningzen Private Limted**
-```
-Dear Hiring Team,
-I am applying for the Data Verification Executive role at Earningzen Private Limted.
-I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am applying for the Arabic Tutor - AI Trainer role at DataAnnotation.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
@@ -44,11 +32,11 @@ Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 80 jobs
+- **linkedin**: 90 jobs
 - **apna**: 209 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
-- **remotive**: 48 jobs
-- **jobicy**: 2 jobs
+- **remotive**: 40 jobs
+- **jobicy**: 1 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.

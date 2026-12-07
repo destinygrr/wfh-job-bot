@@ -1,35 +1,35 @@
 {
-  "when": "2026-12-07T09:34:55+00:00",
+  "when": "2026-12-07T23:40:39+00:00",
   "sources": {
-    "linkedin": "80 jobs",
+    "linkedin": "90 jobs",
     "apna": "209 jobs",
     "naukri": "blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi",
-    "remotive": "48 jobs",
-    "jobicy": "2 jobs"
+    "remotive": "40 jobs",
+    "jobicy": "1 jobs"
   },
-  "fetched": 330,
-  "unique": 248,
-  "new_matching": 3,
-  "alerted": 3,
+  "fetched": 331,
+  "unique": 249,
+  "new_matching": 2,
+  "alerted": 2,
   "below_threshold": 0,
-  "too_old": 1,
-  "irrelevant": 16,
+  "too_old": 0,
+  "irrelevant": 21,
   "onsite_dropped": 1,
   "blocklisted": 0,
-  "outside_city": 37,
+  "outside_city": 36,
   "auth_blocked": 0,
   "queued_next": 0,
-  "matched_role": 66,
-  "total_seen": 3055,
-  "elapsed": 43.51533842086792,
+  "matched_role": 58,
+  "total_seen": 3076,
+  "elapsed": 46.04010820388794,
   "notify": {
-    "whatsapp_greenapi": "OK \u2014 3EB04DF9474F3FE79B440C (via 7107.api.green-api.com)",
+    "whatsapp_greenapi": "OK \u2014 3EB06A7D85E3FB84971010 (via 7107.api.green-api.com)",
     "telegram": "SKIP \u2014 skipped (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set)",
     "ntfy": "SKIP \u2014 skipped (NTFY_TOPIC not set)"
   },
-  "gmail": "8 new job email(s)",
+  "gmail": "3 new job email(s)",
   "gmail_notify": {
-    "whatsapp_greenapi": "OK \u2014 3EB011BCCC741701323B77 (via 7107.api.green-api.com)",
+    "whatsapp_greenapi": "OK \u2014 3EB01B485F8E15641072E9 (via 7107.api.green-api.com)",
     "telegram": "SKIP \u2014 skipped (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set)",
     "ntfy": "SKIP \u2014 skipped (NTFY_TOPIC not set)"
   }
