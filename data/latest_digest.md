@@ -1,20 +1,41 @@
-# WFH Job Bot — digest 16 Dec 2026, 05:50 PM
+# WFH Job Bot — digest 17 Dec 2026, 06:57 AM
 
-**4 new job(s)** matching AI-Testing / Teaching from 251 fetched.
+**3 new job(s)** matching AI-Testing / Teaching from 238 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | AI Trainer | WorkinVirtual | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/ai-trainer-at-workinvirtual-4500360600) |
-| 2 | 83/100 | Equity Derivatives Analyst – Market Linked Debentures (MLD) Desk | Neo Wealth and Asset Management | Mumbai, Maharashtra, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/equity-derivatives-analyst-%E2%80%93-market-linked-debentures-mld-desk-at-neo-wealth-and-asset-management-4501800173) |
-| 3 | 75/100 | Procurement Analyst [T500-31533] | CIBC India | Hyderabad, Telangana, India | ~₹3.78 LPA | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/procurement-analyst-t500-31533-at-cibc-india-4501936998) |
-| 4 | 75/100 | Purchase Executive | Perceptyne | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/purchase-executive-at-perceptyne-4497151044) |
+| 1 | 83/100 | KYC Analyst | Whipl | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/kyc-analyst-at-whipl-4502314041) |
+| 2 | 83/100 | Associate / Senior Associate - KYC & Onboarding | Raise Financial Services | Mumbai Metropolitan Region | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/associate-senior-associate-kyc-onboarding-at-raise-financial-services-4502312516) |
+| 3 | 83/100 | Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) | Artefact | Munich, Bavaria, Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/senior-ki-trainer-in-ai-adoption-consultant-m-w-d-at-artefact-4503220695) |
 
 ## Ready-to-paste cover notes
 
-**1) AI Trainer — WorkinVirtual**
+**1) KYC Analyst — Whipl**
 ```
 Dear Hiring Team,
-I am applying for the AI Trainer role at WorkinVirtual.
+I am applying for the KYC Analyst role at Whipl.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) Associate / Senior Associate - KYC & Onboarding — Raise Financial Services**
+```
+Dear Hiring Team,
+I am applying for the Associate / Senior Associate - KYC & Onboarding role at Raise Financial Services.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**3) Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) — Artefact**
+```
+Dear Hiring Team,
+I am applying for the Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) role at Artefact.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -22,45 +43,12 @@ Regards,
 Gnyanneshwar Rao
 ```
 
-**2) Equity Derivatives Analyst – Market Linked Debentures (MLD) Desk — Neo Wealth and Asset Management**
-```
-Dear Hiring Team,
-I am applying for the Equity Derivatives Analyst – Market Linked Debentures (MLD) Desk role at Neo Wealth and Asset Management.
-I bring 20+ years of experience in equity research, financial analysis and derivatives.
-I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**3) Procurement Analyst [T500-31533] — CIBC India**
-```
-Dear Hiring Team,
-I am applying for the Procurement Analyst [T500-31533] role at CIBC India.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**4) Purchase Executive — Perceptyne**
-```
-Dear Hiring Team,
-I am applying for the Purchase Executive role at Perceptyne.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
 ## Source status
-- **linkedin**: 100 jobs
+- **linkedin**: 70 jobs
 - **apna**: 212 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 3 jobs
+- **jobicy**: 6 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
