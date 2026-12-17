@@ -1,41 +1,41 @@
-# WFH Job Bot — digest 17 Dec 2026, 06:57 AM
+# WFH Job Bot — digest 17 Dec 2026, 02:09 PM
 
-**3 new job(s)** matching AI-Testing / Teaching from 238 fetched.
+**3 new job(s)** matching AI-Testing / Teaching from 241 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | KYC Analyst | Whipl | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/kyc-analyst-at-whipl-4502314041) |
-| 2 | 83/100 | Associate / Senior Associate - KYC & Onboarding | Raise Financial Services | Mumbai Metropolitan Region | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/associate-senior-associate-kyc-onboarding-at-raise-financial-services-4502312516) |
-| 3 | 83/100 | Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) | Artefact | Munich, Bavaria, Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/senior-ki-trainer-in-ai-adoption-consultant-m-w-d-at-artefact-4503220695) |
+| 1 | 93/100 | AI Native Engineer – Quality & Testing | Accenture DACH | Berlin, Berlin, Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/ai-native-engineer-%E2%80%93-quality-testing-at-accenture-dach-4494036313) |
+| 2 | 93/100 | AI Native Engineer – Quality & Testing | Accenture DACH | Munich, Bavaria, Germany | - | LinkedIn | [Apply](https://de.linkedin.com/jobs/view/ai-native-engineer-%E2%80%93-quality-testing-at-accenture-dach-4494039278) |
+| 3 | 83/100 | AI Data Trainer - Dutch and English, Artificial General Intelligence - Studentjob.nl | Jobster | The Hague, South Holland, Netherlands | - | LinkedIn | [Apply](https://nl.linkedin.com/jobs/view/ai-data-trainer-dutch-and-english-artificial-general-intelligence-studentjob-nl-at-jobster-4502403638) |
 
 ## Ready-to-paste cover notes
 
-**1) KYC Analyst — Whipl**
+**1) AI Native Engineer – Quality & Testing — Accenture DACH**
 ```
 Dear Hiring Team,
-I am applying for the KYC Analyst role at Whipl.
-I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am applying for the AI Native Engineer – Quality & Testing role at Accenture DACH.
+I bring 20+ years of experience in remote collaboration, AI data work and analysis.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
-**2) Associate / Senior Associate - KYC & Onboarding — Raise Financial Services**
+**2) AI Native Engineer – Quality & Testing — Accenture DACH**
 ```
 Dear Hiring Team,
-I am applying for the Associate / Senior Associate - KYC & Onboarding role at Raise Financial Services.
-I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am applying for the AI Native Engineer – Quality & Testing role at Accenture DACH.
+I bring 20+ years of experience in remote collaboration, AI data work and analysis.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
-**3) Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) — Artefact**
+**3) AI Data Trainer - Dutch and English, Artificial General Intelligence - Studentjob.nl — Jobster**
 ```
 Dear Hiring Team,
-I am applying for the Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) role at Artefact.
+I am applying for the AI Data Trainer - Dutch and English, Artificial General Intelligence - Studentjob.nl role at Jobster.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -44,7 +44,7 @@ Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 70 jobs
+- **linkedin**: 80 jobs
 - **apna**: 212 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
