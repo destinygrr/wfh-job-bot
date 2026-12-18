@@ -1,10 +1,10 @@
-# WFH Job Bot — digest 18 Dec 2026, 06:20 AM
+# WFH Job Bot — digest 18 Dec 2026, 01:42 PM
 
-**0 new job(s)** matching AI-Testing / Teaching from 240 fetched.
+**0 new job(s)** matching AI-Testing / Teaching from 189 fetched.
 
 
 ## Source status
-- **linkedin**: 70 jobs
+- **linkedin**: 20 jobs
 - **apna**: 211 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
