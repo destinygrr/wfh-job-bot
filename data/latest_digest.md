@@ -1,17 +1,29 @@
-# WFH Job Bot — digest 21 Dec 2026, 06:59 AM
+# WFH Job Bot — digest 21 Dec 2026, 04:48 PM
 
-**1 new job(s)** matching AI-Testing / Teaching from 243 fetched.
+**2 new job(s)** matching AI-Testing / Teaching from 239 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 75/100 | Jassper Shipping - Road Logistics Operations | Jassper Shipping | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/jassper-shipping-road-logistics-operations-at-jassper-shipping-4501135038) |
+| 1 | 83/100 | High School Mathematics Teacher | EduBloom Talent Solutions | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/high-school-mathematics-teacher-at-edubloom-talent-solutions-4503108120) |
+| 2 | 75/100 | Teacher | Kakatiya High School | LB Nagar, Hyderabad | ₹12k-15k/yr | Apna | [Apply](https://apna.co/job/hyderabad/teacher-717397261) |
 
 ## Ready-to-paste cover notes
 
-**1) Jassper Shipping - Road Logistics Operations — Jassper Shipping**
+**1) High School Mathematics Teacher — EduBloom Talent Solutions**
 ```
 Dear Hiring Team,
-I am applying for the Jassper Shipping - Road Logistics Operations role at Jassper Shipping.
+I am applying for the High School Mathematics Teacher role at EduBloom Talent Solutions.
+I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
+I am based in Hyderabad and available for an in-person interview.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) Teacher — Kakatiya High School**
+```
+Dear Hiring Team,
+I am applying for the Teacher role at Kakatiya High School.
 I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
 I am based in Hyderabad and available for an in-person interview.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -21,7 +33,7 @@ Gnyanneshwar Rao
 
 ## Source status
 - **linkedin**: 80 jobs
-- **apna**: 209 jobs
+- **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
 - **jobicy**: 3 jobs
