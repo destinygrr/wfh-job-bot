@@ -1,23 +1,25 @@
-# WFH Job Bot — digest 22 Dec 2026, 07:24 AM
+# WFH Job Bot — digest 22 Dec 2026, 05:27 PM
 
-**7 new job(s)** matching AI-Testing / Teaching from 349 fetched.
+**9 new job(s)** matching AI-Testing / Teaching from 338 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | Online Teachers | Tutero | Singapore | - | LinkedIn | [Apply](https://sg.linkedin.com/jobs/view/online-teachers-at-tutero-4503627462) |
-| 2 | 83/100 | Compliance Analyst (KYC as a Service) | Carta | Singapore, Singapore | - | LinkedIn | [Apply](https://sg.linkedin.com/jobs/view/compliance-analyst-kyc-as-a-service-at-carta-4500374146) |
-| 3 | 75/100 | Senior Manager, Sourcing - DD | DoorDash | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/senior-manager-sourcing-dd-at-doordash-4502451203) |
-| 4 | 75/100 | Associate Manager-Logistics Network Design & Analytics | Carrier | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/associate-manager-logistics-network-design-analytics-at-carrier-4502955894) |
-| 5 | 75/100 | Supply Chain Lead - IN & BD | Syngenta | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/supply-chain-lead-in-bd-at-syngenta-4504593618) |
-| 6 | 75/100 | Deputy Manager, Warehouse & Distribution | Amneal Pharmaceuticals | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/deputy-manager-warehouse-distribution-at-amneal-pharmaceuticals-4503074031) |
-| 7 | 75/100 | Associate, R&D Operations, Warehouse & Logistics | Amgen | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/associate-r-d-operations-warehouse-logistics-at-amgen-4504331992) |
+| 1 | 83/100 | Online Teacher, IG Physics | Crimson Global Academy | Canada Bay, New South Wales, Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/online-teacher-ig-physics-at-crimson-global-academy-4494117804) |
+| 2 | 83/100 | Online Teacher, US Diploma Project Management | Crimson Global Academy | Allendale East, South Australia, Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/online-teacher-us-diploma-project-management-at-crimson-global-academy-4494118823) |
+| 3 | 83/100 | Online VCE Maths or English Tutor (Top 1% VCE Graduates) | Concept Education | New South Wales, Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/online-vce-maths-or-english-tutor-top-1%25-vce-graduates-at-concept-education-4503347326) |
+| 4 | 83/100 | HSC English Tutor, Online (Top 1% HSC Graduates) | Concept Education | New South Wales, Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/hsc-english-tutor-online-top-1%25-hsc-graduates-at-concept-education-4503348328) |
+| 5 | 83/100 | Entry-Level ESL Online Tutor (REFESL22/26*)(Edu.) | eTEFL Training & Recruitment | United Kingdom | - | LinkedIn | [Apply](https://uk.linkedin.com/jobs/view/entry-level-esl-online-tutor-refesl22-26-edu-at-etefl-training-recruitment-4503534136) |
+| 6 | 83/100 | **Expression of Interest** - Maths Teacher - King's InterHigh Online School | King's InterHigh | London, England, United Kingdom | - | LinkedIn | [Apply](https://uk.linkedin.com/jobs/view/expression-of-interest-maths-teacher-king-s-interhigh-online-school-at-king-s-interhigh-4502708431) |
+| 7 | 83/100 | AI & Data Apprenticeship Trainer / Coach | Pertemps Network Group | England, United Kingdom | - | LinkedIn | [Apply](https://uk.linkedin.com/jobs/view/ai-data-apprenticeship-trainer-coach-at-pertemps-network-group-4501185175) |
+| 8 | 83/100 | Loan Verification Officer - CarStart - South Brisbane | Credit Corp | South Brisbane, Queensland, Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/loan-verification-officer-carstart-south-brisbane-at-credit-corp-4502836599) |
+| 9 | 83/100 | KYC Analyst | Movera | Stockport, England, United Kingdom | - | LinkedIn | [Apply](https://uk.linkedin.com/jobs/view/kyc-analyst-at-movera-4502557047) |
 
 ## Ready-to-paste cover notes
 
-**1) Online Teachers — Tutero**
+**1) Online Teacher, IG Physics — Crimson Global Academy**
 ```
 Dear Hiring Team,
-I am applying for the Online Teachers role at Tutero.
+I am applying for the Online Teacher, IG Physics role at Crimson Global Academy.
 I bring 20+ years of experience in teaching, tutoring and mentoring students.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -25,10 +27,76 @@ Regards,
 Gnyanneshwar Rao
 ```
 
-**2) Compliance Analyst (KYC as a Service) — Carta**
+**2) Online Teacher, US Diploma Project Management — Crimson Global Academy**
 ```
 Dear Hiring Team,
-I am applying for the Compliance Analyst (KYC as a Service) role at Carta.
+I am applying for the Online Teacher, US Diploma Project Management role at Crimson Global Academy.
+I bring 20+ years of experience in teaching, tutoring and mentoring students.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**3) Online VCE Maths or English Tutor (Top 1% VCE Graduates) — Concept Education**
+```
+Dear Hiring Team,
+I am applying for the Online VCE Maths or English Tutor (Top 1% VCE Graduates) role at Concept Education.
+I bring 20+ years of experience in teaching, tutoring and mentoring students.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**4) HSC English Tutor, Online (Top 1% HSC Graduates) — Concept Education**
+```
+Dear Hiring Team,
+I am applying for the HSC English Tutor, Online (Top 1% HSC Graduates) role at Concept Education.
+I bring 20+ years of experience in teaching, tutoring and mentoring students.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**5) Entry-Level ESL Online Tutor (REFESL22/26*)(Edu.) — eTEFL Training & Recruitment**
+```
+Dear Hiring Team,
+I am applying for the Entry-Level ESL Online Tutor (REFESL22/26*)(Edu.) role at eTEFL Training & Recruitment.
+I bring 20+ years of experience in teaching, tutoring and mentoring students.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**6) **Expression of Interest** - Maths Teacher - King's InterHigh Online School — King's InterHigh**
+```
+Dear Hiring Team,
+I am applying for the **Expression of Interest** - Maths Teacher - King's InterHigh Online School role at King's InterHigh.
+I bring 20+ years of experience in teaching, tutoring and mentoring students.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**7) AI & Data Apprenticeship Trainer / Coach — Pertemps Network Group**
+```
+Dear Hiring Team,
+I am applying for the AI & Data Apprenticeship Trainer / Coach role at Pertemps Network Group.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**8) Loan Verification Officer - CarStart - South Brisbane — Credit Corp**
+```
+Dear Hiring Team,
+I am applying for the Loan Verification Officer - CarStart - South Brisbane role at Credit Corp.
 I bring 20+ years of experience in documentation, KYC verification and compliance.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -36,64 +104,20 @@ Regards,
 Gnyanneshwar Rao
 ```
 
-**3) Senior Manager, Sourcing - DD — DoorDash**
+**9) KYC Analyst — Movera**
 ```
 Dear Hiring Team,
-I am applying for the Senior Manager, Sourcing - DD role at DoorDash.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**4) Associate Manager-Logistics Network Design & Analytics — Carrier**
-```
-Dear Hiring Team,
-I am applying for the Associate Manager-Logistics Network Design & Analytics role at Carrier.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**5) Supply Chain Lead - IN & BD — Syngenta**
-```
-Dear Hiring Team,
-I am applying for the Supply Chain Lead - IN & BD role at Syngenta.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**6) Deputy Manager, Warehouse & Distribution — Amneal Pharmaceuticals**
-```
-Dear Hiring Team,
-I am applying for the Deputy Manager, Warehouse & Distribution role at Amneal Pharmaceuticals.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**7) Associate, R&D Operations, Warehouse & Logistics — Amgen**
-```
-Dear Hiring Team,
-I am applying for the Associate, R&D Operations, Warehouse & Logistics role at Amgen.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
+I am applying for the KYC Analyst role at Movera.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 200 jobs
-- **apna**: 209 jobs
+- **linkedin**: 190 jobs
+- **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
 - **jobicy**: 5 jobs
