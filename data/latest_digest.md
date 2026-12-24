@@ -1,14 +1,42 @@
-# WFH Job Bot — digest 23 Dec 2026, 09:08 PM
+# WFH Job Bot — digest 24 Dec 2026, 07:09 AM
 
-**0 new job(s)** matching AI-Testing / Teaching from 261 fetched.
+**2 new job(s)** matching AI-Testing / Teaching from 261 fetched.
 
+| # | Trust | Role | Company | Location | Pay | Source | Apply |
+|---|-------|------|---------|----------|-----|--------|-------|
+| 1 | 83/100 | KYC Analyst | Whipl | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/kyc-analyst-at-whipl-4503675264) |
+| 2 | 83/100 | Senior Executive Purchase | CVR Life Sciences Pvt Ltd & Neeta Life sciences | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://www.linkedin.com/jobs/view/4503875967) |
+
+## Ready-to-paste cover notes
+
+**1) KYC Analyst — Whipl**
+```
+Dear Hiring Team,
+I am applying for the KYC Analyst role at Whipl.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) Senior Executive Purchase — CVR Life Sciences Pvt Ltd & Neeta Life sciences**
+```
+Dear Hiring Team,
+I am applying for the Senior Executive Purchase role at CVR Life Sciences Pvt Ltd & Neeta Life sciences.
+I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
+I am based in Hyderabad and available for an in-person interview.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
 
 ## Source status
-- **linkedin**: 100 jobs
+- **linkedin**: 110 jobs
 - **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 6 jobs
+- **jobicy**: 2 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
