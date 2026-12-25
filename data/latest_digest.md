@@ -1,30 +1,14 @@
-# WFH Job Bot — digest 24 Dec 2026, 05:06 PM
+# WFH Job Bot — digest 25 Dec 2026, 07:30 AM
 
-**1 new job(s)** matching AI-Testing / Teaching from 224 fetched.
+**0 new job(s)** matching AI-Testing / Teaching from 221 fetched.
 
-| # | Trust | Role | Company | Location | Pay | Source | Apply |
-|---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 87/100 | Warehouse Manager | Agro Mech Industries | Sanath Nagar, Hyderabad Region | ₹25k-50k/yr | Apna | [Apply](https://apna.co/job/hyderabad-region/warehouse-manager-279925630) |
-
-## Ready-to-paste cover notes
-
-**1) Warehouse Manager — Agro Mech Industries**
-```
-Dear Hiring Team,
-I am applying for the Warehouse Manager role at Agro Mech Industries.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
 
 ## Source status
-- **linkedin**: 70 jobs
-- **apna**: 211 jobs
+- **linkedin**: 50 jobs
+- **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 0 jobs
+- **jobicy**: 1 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
