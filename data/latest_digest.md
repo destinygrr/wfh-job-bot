@@ -1,14 +1,30 @@
-# WFH Job Bot — digest 25 Dec 2026, 07:30 AM
+# WFH Job Bot — digest 25 Dec 2026, 05:08 PM
 
-**0 new job(s)** matching AI-Testing / Teaching from 221 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 253 fetched.
 
+| # | Trust | Role | Company | Location | Pay | Source | Apply |
+|---|-------|------|---------|----------|-----|--------|-------|
+| 1 | 83/100 | Purchase Manager | SG OASIS HR CONSULTANCY PVT LTD | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/purchase-manager-at-sg-oasis-hr-consultancy-pvt-ltd-4506142970) |
+
+## Ready-to-paste cover notes
+
+**1) Purchase Manager — SG OASIS HR CONSULTANCY PVT LTD**
+```
+Dear Hiring Team,
+I am applying for the Purchase Manager role at SG OASIS HR CONSULTANCY PVT LTD.
+I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
+I am based in Hyderabad and available for an in-person interview.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
 
 ## Source status
-- **linkedin**: 50 jobs
+- **linkedin**: 90 jobs
 - **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 1 jobs
+- **jobicy**: 3 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
