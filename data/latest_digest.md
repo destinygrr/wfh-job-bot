@@ -1,26 +1,38 @@
-# WFH Job Bot — digest 25 Dec 2026, 05:08 PM
+# WFH Job Bot — digest 26 Dec 2026, 07:02 AM
 
-**1 new job(s)** matching AI-Testing / Teaching from 253 fetched.
+**2 new job(s)** matching AI-Testing / Teaching from 222 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | Purchase Manager | SG OASIS HR CONSULTANCY PVT LTD | Hyderabad, Telangana, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/purchase-manager-at-sg-oasis-hr-consultancy-pvt-ltd-4506142970) |
+| 1 | 93/100 | Online GCSE & A-Level Maths Teacher (Full-Time, Permanent, 100% Remote) | GLECTA KS1-KS4 11Plus GCSE A-Level | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/online-gcse-a-level-maths-teacher-full-time-permanent-100%25-remote-at-glecta-ks1-ks4-11plus-gcse-a-level-4503728267) |
+| 2 | 83/100 | Senior Data & AI Trainer | QA Ltd | Sheopur, Madhya Pradesh, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/senior-data-ai-trainer-at-qa-ltd-4506383502) |
 
 ## Ready-to-paste cover notes
 
-**1) Purchase Manager — SG OASIS HR CONSULTANCY PVT LTD**
+**1) Online GCSE & A-Level Maths Teacher (Full-Time, Permanent, 100% Remote) — GLECTA KS1-KS4 11Plus GCSE A-Level**
 ```
 Dear Hiring Team,
-I am applying for the Purchase Manager role at SG OASIS HR CONSULTANCY PVT LTD.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
+I am applying for the Online GCSE & A-Level Maths Teacher (Full-Time, Permanent, 100% Remote) role at GLECTA KS1-KS4 11Plus GCSE A-Level.
+I bring 20+ years of experience in teaching, tutoring and mentoring students.
+I am fully set up to work from home with a stable internet connection.
+I can join immediately and would be glad to discuss how I can contribute.
+Regards,
+Gnyanneshwar Rao
+```
+
+**2) Senior Data & AI Trainer — QA Ltd**
+```
+Dear Hiring Team,
+I am applying for the Senior Data & AI Trainer role at QA Ltd.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 90 jobs
+- **linkedin**: 50 jobs
 - **apna**: 210 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
