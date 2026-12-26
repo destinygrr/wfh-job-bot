@@ -1,29 +1,17 @@
-# WFH Job Bot — digest 26 Dec 2026, 07:02 AM
+# WFH Job Bot — digest 26 Dec 2026, 04:05 PM
 
-**2 new job(s)** matching AI-Testing / Teaching from 222 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 220 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 93/100 | Online GCSE & A-Level Maths Teacher (Full-Time, Permanent, 100% Remote) | GLECTA KS1-KS4 11Plus GCSE A-Level | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/online-gcse-a-level-maths-teacher-full-time-permanent-100%25-remote-at-glecta-ks1-ks4-11plus-gcse-a-level-4503728267) |
-| 2 | 83/100 | Senior Data & AI Trainer | QA Ltd | Sheopur, Madhya Pradesh, India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/senior-data-ai-trainer-at-qa-ltd-4506383502) |
+| 1 | 83/100 | AI Trainer | WeCleanAccounts | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/ai-trainer-at-wecleanaccounts-4504701155) |
 
 ## Ready-to-paste cover notes
 
-**1) Online GCSE & A-Level Maths Teacher (Full-Time, Permanent, 100% Remote) — GLECTA KS1-KS4 11Plus GCSE A-Level**
+**1) AI Trainer — WeCleanAccounts**
 ```
 Dear Hiring Team,
-I am applying for the Online GCSE & A-Level Maths Teacher (Full-Time, Permanent, 100% Remote) role at GLECTA KS1-KS4 11Plus GCSE A-Level.
-I bring 20+ years of experience in teaching, tutoring and mentoring students.
-I am fully set up to work from home with a stable internet connection.
-I can join immediately and would be glad to discuss how I can contribute.
-Regards,
-Gnyanneshwar Rao
-```
-
-**2) Senior Data & AI Trainer — QA Ltd**
-```
-Dear Hiring Team,
-I am applying for the Senior Data & AI Trainer role at QA Ltd.
+I am applying for the AI Trainer role at WeCleanAccounts.
 I bring 20+ years of experience in software testing, QA and AI model evaluation.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
@@ -33,7 +21,7 @@ Gnyanneshwar Rao
 
 ## Source status
 - **linkedin**: 50 jobs
-- **apna**: 210 jobs
+- **apna**: 211 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
 - **jobicy**: 3 jobs
