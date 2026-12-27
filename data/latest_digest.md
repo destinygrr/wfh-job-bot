@@ -1,14 +1,14 @@
-# WFH Job Bot — digest 27 Dec 2026, 02:18 PM
+# WFH Job Bot — digest 27 Dec 2026, 08:28 PM
 
-**0 new job(s)** matching AI-Testing / Teaching from 250 fetched.
+**0 new job(s)** matching AI-Testing / Teaching from 255 fetched.
 
 
 ## Source status
-- **linkedin**: 80 jobs
+- **linkedin**: 90 jobs
 - **apna**: 211 jobs
 - **naukri**: blocked by Naukri (captcha) - this is normal from cloud/office IPs; it works when run from your home Wi-Fi
 - **remotive**: 48 jobs
-- **jobicy**: 2 jobs
+- **jobicy**: 1 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
