@@ -1,14 +1,14 @@
-# WFH Job Bot — digest 30 Dec 2026, 05:31 PM
+# WFH Job Bot — digest 31 Dec 2026, 07:46 AM
 
-**0 new job(s)** matching AI-Testing / Teaching from 193 fetched.
+**0 new job(s)** matching AI-Testing / Teaching from 163 fetched.
 
 
 ## Source status
-- **linkedin**: 40 jobs
+- **linkedin**: 10 jobs
 - **apna**: 200 jobs
 - **naukri**: error: ReadTimeout
 - **remotive**: 48 jobs
-- **jobicy**: 1 jobs
+- **jobicy**: 2 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
