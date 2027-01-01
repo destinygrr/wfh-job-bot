@@ -1,26 +1,26 @@
-# WFH Job Bot — digest 01 Jan 2027, 07:57 AM
+# WFH Job Bot — digest 01 Jan 2027, 05:59 PM
 
-**1 new job(s)** matching AI-Testing / Teaching from 219 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 184 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 81/100 | High School Teacher | Gowtham Model School | Ameerpet, Hyderabad | ₹23k-35k/yr | Apna | [Apply](https://apna.co/job/hyderabad/high-school-teacher-361801609) |
+| 1 | 83/100 | AI Trainer - Life Science | Planet Pharma | Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/ai-trainer-life-science-at-planet-pharma-4499706170) |
 
 ## Ready-to-paste cover notes
 
-**1) High School Teacher — Gowtham Model School**
+**1) AI Trainer - Life Science — Planet Pharma**
 ```
 Dear Hiring Team,
-I am applying for the High School Teacher role at Gowtham Model School.
-I bring 20+ years of experience in procurement, supply chain, sourcing and operations.
-I am based in Hyderabad and available for an in-person interview.
+I am applying for the AI Trainer - Life Science role at Planet Pharma.
+I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
 Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 70 jobs
+- **linkedin**: 30 jobs
 - **apna**: 200 jobs
 - **naukri**: error: ReadTimeout
 - **remotive**: 40 jobs
