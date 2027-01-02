@@ -1,18 +1,18 @@
-# WFH Job Bot — digest 01 Jan 2027, 05:59 PM
+# WFH Job Bot — digest 02 Jan 2027, 07:37 AM
 
-**1 new job(s)** matching AI-Testing / Teaching from 184 fetched.
+**1 new job(s)** matching AI-Testing / Teaching from 218 fetched.
 
 | # | Trust | Role | Company | Location | Pay | Source | Apply |
 |---|-------|------|---------|----------|-----|--------|-------|
-| 1 | 83/100 | AI Trainer - Life Science | Planet Pharma | Australia | - | LinkedIn | [Apply](https://au.linkedin.com/jobs/view/ai-trainer-life-science-at-planet-pharma-4499706170) |
+| 1 | 83/100 | KYC Analyst | Whipl | India | - | LinkedIn | [Apply](https://in.linkedin.com/jobs/view/kyc-analyst-at-whipl-4507114625) |
 
 ## Ready-to-paste cover notes
 
-**1) AI Trainer - Life Science — Planet Pharma**
+**1) KYC Analyst — Whipl**
 ```
 Dear Hiring Team,
-I am applying for the AI Trainer - Life Science role at Planet Pharma.
-I bring 20+ years of experience in software testing, QA and AI model evaluation.
+I am applying for the KYC Analyst role at Whipl.
+I bring 20+ years of experience in documentation, KYC verification and compliance.
 I am fully set up to work from home with a stable internet connection.
 I can join immediately and would be glad to discuss how I can contribute.
 Regards,
@@ -20,11 +20,11 @@ Gnyanneshwar Rao
 ```
 
 ## Source status
-- **linkedin**: 30 jobs
+- **linkedin**: 60 jobs
 - **apna**: 200 jobs
 - **naukri**: error: ReadTimeout
 - **remotive**: 40 jobs
-- **jobicy**: 3 jobs
+- **jobicy**: 6 jobs
 
 ## Safety checklist before you apply
 - A genuine employer NEVER asks for a registration fee, security deposit, training fee or 'kit' money. Any request = scam, stop immediately.
